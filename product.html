@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produto - ShopMax</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">S</span>
+                    <span class="logo-text">Shop<span class="accent">Max</span></span>
+                </a>
+                <nav class="nav" id="nav">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                    <a href="index.html#products" class="nav-link">Produtos</a>
+                    <a href="index.html#categories" class="nav-link">Categorias</a>
+                    <a href="index.html#about" class="nav-link">Sobre</a>
+                    <a href="index.html#contact" class="nav-link">Contato</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-btn" aria-label="Carrinho">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Detalhes do Produto</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Inicio</a> / <a href="index.html#products">Produtos</a> / <span>Detalhes</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail -->
+    <section class="product-page">
+        <div class="container" id="productDetail">
+            <!-- Rendered by JS -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">S</span>
+                        <span class="logo-text">Shop<span class="accent">Max</span></span>
+                    </a>
+                    <p>Sua loja online com os melhores produtos e precos do mercado.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Rapidos</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#products">Produtos</a>
+                    <a href="index.html#categories">Categorias</a>
+                    <a href="cart.html">Carrinho</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Categorias</h4>
+                    <a href="index.html#products">Eletronicos</a>
+                    <a href="index.html#products">Moda</a>
+                    <a href="index.html#products">Casa & Decoracao</a>
+                    <a href="index.html#products">Esportes</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <p>contato@shopmax.com.br</p>
+                    <p>(11) 99999-9999</p>
+                    <p>Sao Paulo, SP - Brasil</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ShopMax. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast">
+        <span id="toastMessage">Produto adicionado ao carrinho!</span>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
